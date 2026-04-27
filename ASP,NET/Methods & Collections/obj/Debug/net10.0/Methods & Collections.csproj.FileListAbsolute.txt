@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\orange\ASP,NET\Methods & Collections\bin\Debug\net10.0\Methods & Collections.exe
+C:\Users\user\Desktop\orange\ASP,NET\Methods & Collections\bin\Debug\net10.0\Methods & Collections.deps.json
+C:\Users\user\Desktop\orange\ASP,NET\Methods & Collections\bin\Debug\net10.0\Methods & Collections.runtimeconfig.json
+C:\Users\user\Desktop\orange\ASP,NET\Methods & Collections\bin\Debug\net10.0\Methods & Collections.dll
+C:\Users\user\Desktop\orange\ASP,NET\Methods & Collections\bin\Debug\net10.0\Methods & Collections.pdb
+C:\Users\user\Desktop\orange\ASP,NET\Methods & Collections\obj\Debug\net10.0\Methods & Collections.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\orange\ASP,NET\Methods & Collections\obj\Debug\net10.0\Methods & Collections.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\orange\ASP,NET\Methods & Collections\obj\Debug\net10.0\Methods & Collections.AssemblyInfo.cs
+C:\Users\user\Desktop\orange\ASP,NET\Methods & Collections\obj\Debug\net10.0\Methods & Collections.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\orange\ASP,NET\Methods & Collections\obj\Debug\net10.0\Methods & Collections.dll
+C:\Users\user\Desktop\orange\ASP,NET\Methods & Collections\obj\Debug\net10.0\refint\Methods & Collections.dll
+C:\Users\user\Desktop\orange\ASP,NET\Methods & Collections\obj\Debug\net10.0\Methods & Collections.pdb
+C:\Users\user\Desktop\orange\ASP,NET\Methods & Collections\obj\Debug\net10.0\Methods & Collections.genruntimeconfig.cache
+C:\Users\user\Desktop\orange\ASP,NET\Methods & Collections\obj\Debug\net10.0\ref\Methods & Collections.dll

@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\orange\ASP,NET\Object-Oriented Programming (OOP) in C#\obj\Debug\net10.0\Object-Oriented Programming (OOP) in C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\orange\ASP,NET\Object-Oriented Programming (OOP) in C#\obj\Debug\net10.0\Object-Oriented Programming (OOP) in C#.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\orange\ASP,NET\Object-Oriented Programming (OOP) in C#\obj\Debug\net10.0\Object-Oriented Programming (OOP) in C#.AssemblyInfo.cs
+C:\Users\user\Desktop\orange\ASP,NET\Object-Oriented Programming (OOP) in C#\obj\Debug\net10.0\Object-Oriented Programming (OOP) in C#.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\orange\ASP,NET\Object-Oriented Programming (OOP) in C#\bin\Debug\net10.0\Object-Oriented Programming (OOP) in C#.exe
+C:\Users\user\Desktop\orange\ASP,NET\Object-Oriented Programming (OOP) in C#\bin\Debug\net10.0\Object-Oriented Programming (OOP) in C#.deps.json
+C:\Users\user\Desktop\orange\ASP,NET\Object-Oriented Programming (OOP) in C#\bin\Debug\net10.0\Object-Oriented Programming (OOP) in C#.runtimeconfig.json
+C:\Users\user\Desktop\orange\ASP,NET\Object-Oriented Programming (OOP) in C#\bin\Debug\net10.0\Object-Oriented Programming (OOP) in C#.dll
+C:\Users\user\Desktop\orange\ASP,NET\Object-Oriented Programming (OOP) in C#\bin\Debug\net10.0\Object-Oriented Programming (OOP) in C#.pdb
+C:\Users\user\Desktop\orange\ASP,NET\Object-Oriented Programming (OOP) in C#\obj\Debug\net10.0\Object-Oriented Programming (OOP) in C#.dll
+C:\Users\user\Desktop\orange\ASP,NET\Object-Oriented Programming (OOP) in C#\obj\Debug\net10.0\refint\Object-Oriented Programming (OOP) in C#.dll
+C:\Users\user\Desktop\orange\ASP,NET\Object-Oriented Programming (OOP) in C#\obj\Debug\net10.0\Object-Oriented Programming (OOP) in C#.pdb
+C:\Users\user\Desktop\orange\ASP,NET\Object-Oriented Programming (OOP) in C#\obj\Debug\net10.0\Object-Oriented Programming (OOP) in C#.genruntimeconfig.cache
+C:\Users\user\Desktop\orange\ASP,NET\Object-Oriented Programming (OOP) in C#\obj\Debug\net10.0\ref\Object-Oriented Programming (OOP) in C#.dll
